@@ -1,0 +1,23 @@
+:root{--bg:#fff8ee;--card:#fff;--ink:#2b1a14;--soft:#6d554a;--red:#7d170f;--line:#ecdcc6;--gold:#fad678;--link:#a5300f}
+@media (prefers-color-scheme:dark){:root{--bg:#1c110e;--card:#291a15;--ink:#f8eadd;--soft:#ccb2a2;--line:#46302a;--link:#ffab7a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif}
+a{color:var(--link)}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero{background:radial-gradient(circle at 24% 40%,#a52a17,#7d170f 50%,#4d0b0a);color:#fff7ec}
+.hero .wrap{display:flex;align-items:center;gap:40px;padding-top:52px;padding-bottom:52px}
+.hero img{width:176px;height:176px;border-radius:38px;box-shadow:0 10px 30px #0006;flex:none}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+.hero p{margin:0 0 8px;max-width:36em}.hero .soon{color:var(--gold);margin-top:16px;font-weight:600}
+h2{color:var(--link);font-size:25px;line-height:1.3;margin:44px 0 12px}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:4px 0 14px}
+.shots img{width:220px;height:auto;aspect-ratio:9/16;border-radius:16px;border:1px solid var(--line);flex:none}
+ul.f{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));column-gap:36px}
+ul.f li{padding:14px 0;border-top:1px solid var(--line)}ul.f b{display:block}ul.f span{color:var(--soft)}
+footer{margin-top:52px;border-top:1px solid var(--line);color:var(--soft);padding:22px 0 36px}
+.bar{background:#7d170f}.bar .wrap{padding-top:14px;padding-bottom:14px}.bar a{color:#fff7ec;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:12px}
+.bar img{width:36px;height:36px;border-radius:9px}
+.doc{max-width:740px}.doc h1{font-size:34px;margin:32px 0 8px}.doc h2{font-size:20px;margin:28px 0 4px}.doc p{margin:0 0 12px;overflow-wrap:anywhere}
+.langs{display:flex;gap:22px;flex-wrap:wrap;margin:26px 0 0}.langs a{padding:6px 0}
+article+article{border-top:1px solid var(--line);margin-top:44px}
+@media (max-width:640px){.hero .wrap{flex-direction:column;align-items:flex-start;gap:24px;padding-top:36px;padding-bottom:36px}.hero img{width:120px;height:120px;border-radius:27px}}
